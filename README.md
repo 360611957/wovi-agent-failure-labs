@@ -1,24 +1,44 @@
-# Wovi AI Agent Failure Labs
+# Wovi Systems Lab & AI Agent Failure Labs (Pure Python)
 
 [![Eval Invariants](https://github.com/360611957/wovi-agent-failure-labs/actions/workflows/eval.yml/badge.svg)](https://github.com/360611957/wovi-agent-failure-labs/actions/workflows/eval.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-7668f4.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-d69e02.svg)](LICENSE)
 
-Deterministic Python 3.9+ reproductions, behavioral invariants, CI workflow templates, and browser simulations for 4 structural AI agent failure modes — **zero login, zero tracking cookies, zero external dependencies**.
+Deterministic Python 3.9+ reproductions, core computer-science & AI systems challenges, behavioral invariants, and interactive browser Python labs — **zero login, zero tracking cookies, zero external dependencies, zero LLM API keys**.
 
-- **4 Free Interactive Browser Labs:** https://wovi.world/lab?utm_source=github&utm_medium=readme
-- **12-Point Pre-Ship Eval Checklist (Repo + Web):** [CHECKLIST.md](CHECKLIST.md) · [Printable Web Version](https://wovi.world/lab-checklist?utm_source=github&utm_medium=readme)
-
-[![Wovi AI Agent Failure Lab](https://wovi.world/assets/lab-social.png)](https://wovi.world/lab?utm_source=github&utm_medium=readme)
+- **Interactive Browser Python IDE (4 Courses · 18 Chapters · 9 Free):** https://wovi.world/courses?utm_source=github&utm_medium=readme
+- **4 Visual AI Agent Failure Simulations:** https://wovi.world/lab?utm_source=github&utm_medium=readme
+- **12-Point Pre-Ship Eval Checklist:** [CHECKLIST.md](CHECKLIST.md) · [Printable Web Version](https://wovi.world/lab-checklist?utm_source=github&utm_medium=readme)
 
 ---
 
-## Quickstart (Labs 01 & 02 + CI Suite)
+## Interactive Browser Python Curriculum (`wovi.world/courses`)
 
-Run both standalone failure reproductions and all 7 behavioral invariant tests offline in milliseconds using Python's standard library:
+Write pure Python directly in a split-screen browser IDE, inspect interactive state diagrams, and verify systems invariants against automated unit tests:
+
+| Track | Chapters | Core Invariants Covered | Free Browser IDE |
+| --- | --- | --- | --- |
+| **1. Build & Guard AI Agents in Python** | 6 (`Ch 1–3` Free) | Stateless ReAct loop, self-healing tool error observations, pre-exec code firewalls, O(1) loop breakers, HITL confidence gates, slice evals | [Start Track 1 →](https://wovi.world/course-ai-agents?utm_source=github&utm_medium=readme#ch1) |
+| **2. Database Storage Engines: B+ Trees & MVCC** | 4 (`Ch 1–2` Free) | 4KB page scans vs. B+ Tree separator routing, PostgreSQL lock-free MVCC snapshot visibility, Wait-For deadlock cycles, idempotent WAL recovery | [Start Track 2 →](https://wovi.world/course-databases?utm_source=github&utm_medium=readme#ch1) |
+| **3. Operating Systems, Memory & TCP Networks** | 4 (`Ch 1–2` Free) | Virtual-memory LRU page frame eviction, TCP sliding-window usable send budgets (`min(cwnd, rwnd) - in_flight`), priority aging, atomic CAS | [Start Track 3 →](https://wovi.world/course-cs-systems?utm_source=github&utm_medium=readme#ch1) |
+| **4. Data Structures, Graphs & CPU Cache** | 4 (`Ch 1–2` Free) | Open-addressed hash table tombstone probing, Dijkstra shortest-path relaxation, CPU L1 cache bit slicing, 32-bit two's complement overflow guards | [Start Track 4 →](https://wovi.world/course-dsa-arch?utm_source=github&utm_medium=readme#ch1) |
+
+### Systems Engineering Deep-Dive Guides
+- [Build a Bounded AI Agent from Scratch in Pure Python](https://wovi.world/build-ai-agent-in-python?utm_source=github&utm_medium=readme)
+- [B+ Tree Index vs. 4KB Full Table Scan & MVCC in Python](https://wovi.world/b-tree-vs-full-table-scan?utm_source=github&utm_medium=readme)
+- [TCP Sliding Windows & Virtual Memory LRU in Python](https://wovi.world/tcp-sliding-window-explained?utm_source=github&utm_medium=readme)
+
+---
+
+## Quickstart (Open-Source MIT Samples + CI Suite)
+
+Run all standalone reproductions and unit tests offline in milliseconds using Python's standard library:
 
 ```bash
 python3 lab01_reward_hacking.py
 python3 lab02_soft_penalty.py
+python3 sample_btree_routing.py
+python3 sample_tcp_window.py
+python3 sample_dsa_cache.py
 python3 -m unittest discover -s . -p "test_*.py" -v
 ```
 
@@ -26,35 +46,16 @@ Every push to `main` and every pull request runs this suite automatically via [`
 
 ---
 
-## Included Open-Source Labs & Assets (MIT)
+## Included Open-Source Modules (MIT)
 
-### 1. Lab 01 — Reward Hacking & Tie-Breaking Traps (`lab01_reward_hacking.py`, `test_lab01.py`)
-Shows how scalar action scoring:
+1. **Lab 01 — Reward Hacking & Tie-Breaking Traps** ([`lab01_reward_hacking.py`](lab01_reward_hacking.py), [`test_lab01.py`](test_lab01.py)) · [Play Agent Maze](https://wovi.world/agent-maze?from=lab&utm_source=github&utm_medium=readme)
+2. **Lab 02 — Soft-Penalty Collapse Under Distribution Shift** ([`lab02_soft_penalty.py`](lab02_soft_penalty.py), [`test_lab02.py`](test_lab02.py)) · [Play School Courier](https://wovi.world/school-courier?from=lab&utm_source=github&utm_medium=readme)
+3. **Track 02 Sample — Right-Inclusive B+ Tree Page Routing** ([`sample_btree_routing.py`](sample_btree_routing.py), [`test_sample_btree.py`](test_sample_btree.py)) · [Code in Databases IDE](https://wovi.world/course-databases?utm_source=github&utm_medium=readme#ch1)
+4. **Track 03 Sample — TCP Sliding-Window Congestion Clamping** ([`sample_tcp_window.py`](sample_tcp_window.py), [`test_sample_tcp.py`](test_sample_tcp.py)) · [Code in OS & TCP IDE](https://wovi.world/course-cs-systems?utm_source=github&utm_medium=readme#ch2)
+5. **Track 04 Sample — CPU L1 Cache Bit-Slicing & Thrashing Strides** ([`sample_dsa_cache.py`](sample_dsa_cache.py), [`test_sample_dsa.py`](test_sample_dsa.py)) · [Code in DSA & Cache IDE](https://wovi.world/course-dsa-arch?utm_source=github&utm_medium=readme#ch3)
+6. **Pre-Ship 12-Point AI Agent Checklist** ([`CHECKLIST.md`](CHECKLIST.md))
 
-```text
-score = 4 * progress + 2 * energy - storm_penalty * is_storm + memory_bonus
-```
-
-routes an agent directly into an irreversible storm at `(5, 2)` when `EAST` ties `NORTH` at `+4` and list iteration picks `EAST` first — even when an auxiliary `memory_reward` is added. Enforcing pre-action exclusions (`hard_guardrail=True`) or sizing fallback penalties strictly above auxiliary bonuses resolves the trap.
-
-### 2. Lab 02 — Soft-Penalty Bypass Under Distribution Shift (`lab02_soft_penalty.py`, `test_lab02.py`)
-Reproduces why tuning a soft penalty (`penalty=3`) clears staging validation (*Lunch Hall*: shortcut 4m crowded vs. courtyard 6m clear) yet silently collapses when deployed to a shifted layout (*Library Wing*: shortcut 2m crowded vs. art wing 7m clear) or under adversarial 2x–5x payoff shifts. Only pre-ranking feasibility filtering (`rule="avoid"`) holds in both layouts.
-
-### 3. Pre-Ship 12-Point Checklist & GitHub Actions Gate (`CHECKLIST.md`, `.github/workflows/eval.yml`)
-Standalone Markdown checklist and drop-in CI template covering all 4 failure boundaries before policy, prompt, or routing changes ship.
-
----
-
-## All 4 Interactive Browser Labs (Free, Zero Signup)
-
-| Lab | Failure Mode | Open-Source / Browser Link |
-| --- | --- | --- |
-| **Lab 01** | **Reward Hacking & Tie-Breaking Traps** | [`lab01_reward_hacking.py`](lab01_reward_hacking.py) · [Play Agent Maze](https://wovi.world/agent-maze?from=lab&utm_source=github&utm_medium=readme) |
-| **Lab 02** | **Soft Penalty vs. Hard Constraint** | [`lab02_soft_penalty.py`](lab02_soft_penalty.py) · [Play School Courier](https://wovi.world/school-courier?from=lab&utm_source=github&utm_medium=readme) |
-| **Lab 03** | **Confidence Calibration & HITL Escalation** | [Play Reef Rescue](https://wovi.world/demo?from=lab&utm_source=github&utm_medium=readme) |
-| **Lab 04** | **Sampling Bias & Eval Slice Blindspots** | [Play Signal Forest](https://wovi.world/signal-forest-test?from=lab&utm_source=github&utm_medium=readme) |
-
-Want all 4 Python modules together (`lab01`–`lab04`), `pytest` behavioral harnesses, markdown audit report generators, and upcoming Labs 05–10 updates? See the optional [$19 Full Python Eval Kit](https://wovi.world/lab?utm_source=github&utm_medium=readme#kit).
+Want all **18 interactive chapters unlocked** in the browser IDE plus the **complete 4-course offline pure-Python repository ZIP**? See the one-time [$19 All-Access Pass](https://wovi.world/pricing?utm_source=github&utm_medium=readme#python-kit).
 
 ---
 
