@@ -6,9 +6,10 @@
 Visual, beginner-friendly Computer Science & AI mental models, deterministic Python 3.9+ reproductions, and interactive browser coding challenges — **zero login, zero tracking cookies, zero external dependencies, zero LLM API keys**.
 
 - **3-Stage Interactive CS & AI Hub (7 Courses · 38 Chapters · 21 Free):** https://wovi.world/courses?utm_source=github&utm_medium=readme
-- **Illustrated Popular-AI Guide (How ChatGPT Actually Works):** https://wovi.world/how-chatgpt-actually-works?utm_source=github&utm_medium=readme
+- **Zero-Code Applied AI & Prompt Workbench (8 Interactive Scenarios · 5 Free):** https://wovi.world/use-ai?utm_source=github&utm_medium=readme
+- **Curated AI Tools & $0 Alternatives Directory (32 Vetted Tools + 30s Stack Matcher):** https://wovi.world/ai-tools?utm_source=github&utm_medium=readme
+- **4 Prompt Guardrails & $0 Offline Stack Cheat Sheet:** [PROMPT_AND_TOOL_STACK.md](PROMPT_AND_TOOL_STACK.md) · [Printable Web Cheat Sheet](https://wovi.world/lab-checklist?utm_source=github&utm_medium=readme)
 - **4 Visual AI Agent Failure Simulations:** https://wovi.world/lab?utm_source=github&utm_medium=readme
-- **12-Point Pre-Ship Eval Checklist:** [CHECKLIST.md](CHECKLIST.md) · [Printable Web Version](https://wovi.world/lab-checklist?utm_source=github&utm_medium=readme)
 
 ---
 
@@ -26,8 +27,12 @@ Explore everyday visual analogies, drag live probability/system sliders, and twe
 | **Stage 2 · C6: Operating Systems & Reliable Wi-Fi/TCP** | 6 (`Ch 1–3` Free) | Virtual-memory LRU frame caching, TCP sliding-window speed budgets, priority aging, atomic CAS, CIDR IP routing | [Start C6 Free →](https://wovi.world/course-cs-systems?utm_source=github&utm_medium=readme#ch1) |
 | **Stage 3 · C7: Build & Guard Practical AI Agents in Python** | 6 (`Ch 1–3` Free) | Stateless ReAct loop, tool error recovery, pre-exec spending firewalls, O(1) loop breakers, HITL gates, slice evals | [Start C7 Free →](https://wovi.world/course-ai-agents?utm_source=github&utm_medium=readme#ch1) |
 
-### Illustrated & Deep-Dive Guides
+### Illustrated CS, AI & Tool Comparison Guides
 - [How ChatGPT Actually Picks the Next Word: Tokens, Temperature, Hallucinations & Open-Book RAG](https://wovi.world/how-chatgpt-actually-works?utm_source=github&utm_medium=readme)
+- [ChatGPT vs. Claude vs. Gemini (& the $0 Multi-Tool AI Stack)](https://wovi.world/chatgpt-vs-claude-vs-gemini?utm_source=github&utm_medium=readme)
+- [Perplexity vs. Google NotebookLM vs. ChatGPT Search: Zero-Hallucination Research](https://wovi.world/perplexity-vs-notebooklm-vs-chatgpt?utm_source=github&utm_medium=readme)
+- [Cursor vs. Bolt.new vs. Lovable vs. Claude Artifacts: Beginner Builder Ladder](https://wovi.world/cursor-vs-bolt-vs-lovable?utm_source=github&utm_medium=readme)
+- [Stop Paying $100/Month for 5 AI Subscriptions: Best Free & Local Open-Source Alternatives](https://wovi.world/free-local-ai-alternatives?utm_source=github&utm_medium=readme)
 - [Build a Bounded AI Agent from Scratch in Pure Python](https://wovi.world/build-ai-agent-in-python?utm_source=github&utm_medium=readme)
 - [B+ Tree Index vs. 4KB Full Table Scan & MVCC in Python](https://wovi.world/b-tree-vs-full-table-scan?utm_source=github&utm_medium=readme)
 - [TCP Sliding Windows & Virtual Memory LRU in Python](https://wovi.world/tcp-sliding-window-explained?utm_source=github&utm_medium=readme)
@@ -63,9 +68,9 @@ Every push to `main` and every pull request runs this suite automatically via [`
 5. **Stage 2 · Databases — Right-Inclusive B+ Tree Page Routing** ([`sample_btree_routing.py`](sample_btree_routing.py), [`test_sample_btree.py`](test_sample_btree.py)) · [Code in Databases IDE](https://wovi.world/course-databases?utm_source=github&utm_medium=readme#ch1)
 6. **Stage 2 · OS & Networks — TCP Sliding-Window Congestion Clamping** ([`sample_tcp_window.py`](sample_tcp_window.py), [`test_sample_tcp.py`](test_sample_tcp.py)) · [Code in OS & TCP IDE](https://wovi.world/course-cs-systems?utm_source=github&utm_medium=readme#ch2)
 7. **Stage 2 · DSA & Hardware — CPU L1 Cache Bit-Slicing & Thrashing Strides** ([`sample_dsa_cache.py`](sample_dsa_cache.py), [`test_sample_dsa.py`](test_sample_dsa.py)) · [Code in DSA & Cache IDE](https://wovi.world/course-dsa-arch?utm_source=github&utm_medium=readme#ch3)
-8. **Pre-Ship 12-Point AI Agent Checklist** ([`CHECKLIST.md`](CHECKLIST.md))
+8. **4 Anti-Hallucination Prompt Guardrails & $0 AI Stack** ([`PROMPT_AND_TOOL_STACK.md`](PROMPT_AND_TOOL_STACK.md)) + **12-Point AI Agent Eval Checklist** ([`CHECKLIST.md`](CHECKLIST.md))
 
-Want **all 38 interactive chapters unlocked** across all 7 courses plus the **complete 50-test offline pure-Python repository ZIP**? See the one-time [$19 All-Access Pass](https://wovi.world/pricing?utm_source=github&utm_medium=readme#python-kit).
+Want **all 38 interactive chapters & 8 Pro Applied AI Playbooks unlocked** plus the **complete 50-test offline pure-Python & Markdown playbooks ZIP**? See the one-time [$19 All-Access Pass](https://wovi.world/pricing?utm_source=github&utm_medium=readme#python-kit).
 
 ---
 
