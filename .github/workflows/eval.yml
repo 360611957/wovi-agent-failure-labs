@@ -15,6 +15,11 @@ jobs:
           python-version: "3.11"
       - name: Run zero-dependency behavioral eval invariants
         run: |
+          python3 sample_llm_temperature_rag.py
+          python3 sample_dns_password_hash.py
           python3 lab01_reward_hacking.py
           python3 lab02_soft_penalty.py
+          python3 sample_btree_routing.py
+          python3 sample_tcp_window.py
+          python3 sample_dsa_cache.py
           python3 -m unittest discover -s . -p "test_*.py" -v
