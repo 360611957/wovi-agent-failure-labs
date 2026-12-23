@@ -4,6 +4,8 @@ Interactive zero-code prompt workbench & 32-tool comparison radar:
 - **Use AI Workbench (Zero-Code Prompt Simulator):** https://wovi.world/use-ai?utm_source=github&utm_medium=prompt_guide
 - **Curated AI Tools & $0 Alternatives Radar (32 Tools + 30s Matcher):** https://wovi.world/ai-tools?utm_source=github&utm_medium=prompt_guide
 - **Full $0 Specialist & Offline AI Stack Guide:** https://wovi.world/free-local-ai-alternatives?utm_source=github&utm_medium=prompt_guide
+- **Zero-Terminal Local AI Runners (LM Studio vs. Ollama vs. Jan.ai):** https://wovi.world/lm-studio-vs-ollama-vs-jan?utm_source=github&utm_medium=prompt_guide
+- **Office AI Stack (Notion AI vs. NotebookLM vs. Claude & Gamma):** https://wovi.world/notion-ai-vs-notebooklm-vs-claude?utm_source=github&utm_medium=prompt_guide
 
 ---
 
@@ -18,6 +20,18 @@ Instead of paying $95–$110/month across five overlapping cloud chatbots (and s
 | **Live web search & peer-reviewed papers** | **Perplexity Free** + **Consensus** | Download verified PDFs -> local RAG | Always click numbered footnotes to filter thin SEO blogs |
 | **Confidential meeting & lecture transcription** | NotebookLM Audio Import | **Whisper** (`MacWhisper` / `Vibe`) | Enable local speaker diarization if multi-speaker labels matter |
 | **Private image generation (no public gallery)** | ChatGPT Free daily tier | **FLUX.1 Schnell** (`Draw Things`) | Midjourney Basic/Standard galleries are public by default |
+
+---
+
+## 1b. Laptop RAM → Offline Quantized Model Sizing (`Q4_K_M`)
+
+Always leave ~4 GB of RAM free for macOS/Windows and your browser tabs. Use 4-bit quantized `Q4_K_M` weights (~97% of full accuracy at ~30% of raw memory size). Full runner comparison (`LM Studio` vs. `Jan.ai` vs. `Ollama + Open WebUI`): https://wovi.world/lm-studio-vs-ollama-vs-jan?utm_source=github&utm_medium=prompt_guide
+
+| Your Laptop RAM | Safe Model Size | Download Size (`Q4_K_M`) | Recommended Open-Weight Models | Smooth Offline Workflows |
+| --- | --- | --- | --- | --- |
+| **8 GB RAM** | `3B – 4B` | `~2.0 – 2.6 GB` | `Llama 3.2 3B`, `Qwen 2.5 3B`, `Gemma 2 2B` | Email polishing, bullet briefs, private rewriting, quick translation |
+| **16 GB RAM** | `7B – 8B` | `~4.5 – 5.2 GB` | `Qwen 2.5 7B`, `Llama 3.1 8B`, `Mistral 7B` | Contract checks, Excel formulas, Python scripts + local Whisper audio |
+| **24 – 32 GB+ RAM** | `14B – 32B` | `~9.0 – 19.5 GB` | `Qwen 2.5 14B / 32B`, `DeepSeek-R1 Distill 14B` | Multi-step logic, local repo refactoring, long-document synthesis |
 
 ---
 
