@@ -30,6 +30,7 @@ Explore everyday visual analogies, drag live probability/system sliders, and twe
 
 ### Illustrated CS, AI & Tool Comparison Guides
 - [How ChatGPT Actually Picks the Next Word: Tokens, Temperature, Hallucinations & Open-Book RAG](https://wovi.world/how-chatgpt-actually-works?utm_source=github&utm_medium=readme)
+- [Why Websites Never Store Your Password: Plain Hash vs. Salted Hash, DNS & HTTPS](https://wovi.world/how-passwords-and-salted-hashing-work?utm_source=github&utm_medium=readme)
 - [ChatGPT vs. Claude vs. Gemini (& the $0 Multi-Tool AI Stack)](https://wovi.world/chatgpt-vs-claude-vs-gemini?utm_source=github&utm_medium=readme)
 - [Perplexity vs. Google NotebookLM vs. ChatGPT Search: Zero-Hallucination Research](https://wovi.world/perplexity-vs-notebooklm-vs-chatgpt?utm_source=github&utm_medium=readme)
 - [Cursor vs. Bolt.new vs. Lovable vs. Claude Artifacts: Beginner Builder Ladder](https://wovi.world/cursor-vs-bolt-vs-lovable?utm_source=github&utm_medium=readme)
